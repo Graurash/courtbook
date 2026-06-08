@@ -112,7 +112,7 @@ courtbook/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/pollycarp/courtbook.git
+git clone https://github.com/Graurash/courtbook.git
 cd courtbook
 ```
 
