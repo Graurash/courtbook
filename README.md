@@ -13,7 +13,7 @@ A full-stack web application for booking football and tennis courts at a multi-s
 |---|---|
 | **Live Site** | https://courtbook.infinityfreeapp.com/index.php |
 | **Admin Panel** | https://courtbook.infinityfreeapp.com/manage/login.php |
-| **GitHub Repository** | https://github.com/pollycarp/courtbook |
+| **GitHub Repository** | https://github.com/Graurash/courtbook.git |
 
 ---
 
